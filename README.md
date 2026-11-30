@@ -2,6 +2,8 @@
 
 После экспорта эта папка содержит только `index.html`, CSS, JavaScript и JSON-данные. Её можно выложить на GitHub Pages, Cloudflare Pages или Netlify без Python-сервера.
 
+Для GitHub Pages добавлен пустой файл `.nojekyll`, чтобы Pages отдавал статические JSON-файлы напрямую, без обработки Jekyll.
+
 ## Сборка
 
 ```bash
